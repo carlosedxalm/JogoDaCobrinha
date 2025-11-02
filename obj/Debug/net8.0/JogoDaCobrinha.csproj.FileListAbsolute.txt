@@ -1,0 +1,5 @@
+C:\Projetos\CSharp\JogoDaCobrinha\JogoDaCobrinha\obj\Debug\net8.0\JogoDaCobrinha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\CSharp\JogoDaCobrinha\JogoDaCobrinha\obj\Debug\net8.0\JogoDaCobrinha.AssemblyInfoInputs.cache
+C:\Projetos\CSharp\JogoDaCobrinha\JogoDaCobrinha\obj\Debug\net8.0\JogoDaCobrinha.AssemblyInfo.cs
+C:\Projetos\CSharp\JogoDaCobrinha\JogoDaCobrinha\obj\Debug\net8.0\JogoDaCobrinha.csproj.CoreCompileInputs.cache
+C:\Projetos\CSharp\JogoDaCobrinha\JogoDaCobrinha\obj\Debug\net8.0\JogoDaCobrinha.sourcelink.json
